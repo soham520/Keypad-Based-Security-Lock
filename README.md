@@ -38,3 +38,14 @@ The system successfully verifies the entered password and controls the servo mot
 
 ## Project Status
 Completed and tested successfully using Wokwi simulation.
+
+
+
+## Project Screenshots
+
+### Access Granted
+![Access Granted](Access-Granted.png.jpeg)
+
+### Wrong Password
+![Wrong Password](Wrong-Password.png.jpeg)
+
